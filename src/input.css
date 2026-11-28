@@ -1,0 +1,105 @@
+
+@import "tailwindcss";
+
+@source "../";
+@source "../admin";
+@source "../includes";
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("../fonts/Vazirmatn.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: "Vazirmatn", sans-serif;
+
+    --color-lumera-chocolate: #49352f;
+    --color-lumera-rosegold: #a77b70;
+    --color-lumera-blush: #d8b9a8;
+    --color-lumera-cream: #f2e9e2;
+    --color-lumera-ivory: #fcfaf7;
+
+    --color-white: #fcfaf7;
+
+    --color-slate-50: #f2e9e2;
+    --color-slate-100: #ede4dc;
+    --color-slate-200: #e5d5cc;
+    --color-slate-300: #d8b9a8;
+    --color-slate-400: #b89284;
+    --color-slate-500: #a77b70;
+    --color-slate-600: #7d5e56;
+    --color-slate-700: #5c443e;
+    --color-slate-800: #49352f;
+    --color-slate-900: #49352f;
+    --color-slate-950: #2b1e1a;
+
+    --color-rose-50: #f2e9e2;
+    --color-rose-100: #ede4dc;
+    --color-rose-200: #e5d5cc;
+    --color-rose-400: #c49a8c;
+    --color-rose-500: #a77b70;
+    --color-rose-600: #8f655c;
+    --color-rose-700: #49352f;
+
+    --color-violet-50: #f2e9e2;
+    --color-violet-100: #ede4dc;
+    --color-violet-200: #e5d5cc;
+    --color-violet-300: #d8b9a8;
+    --color-violet-500: #a77b70;
+    --color-violet-600: #49352f;
+    --color-violet-700: #3d2a25;
+    --color-violet-800: #49352f;
+
+    --color-indigo-50: #f2e9e2;
+    --color-indigo-400: #a77b70;
+    --color-indigo-600: #49352f;
+
+    --color-sky-50: #f2e9e2;
+    --color-sky-100: #ede4dc;
+    --color-sky-600: #a77b70;
+    --color-sky-700: #49352f;
+
+    --color-purple-50: #f2e9e2;
+    --color-purple-500: #a77b70;
+    --color-purple-600: #49352f;
+    --color-purple-700: #49352f;
+
+    --color-emerald-50: #f2e9e2;
+    --color-emerald-100: #ede4dc;
+    --color-emerald-200: #e5d5cc;
+    --color-emerald-500: #8f9a7a;
+    --color-emerald-600: #6b7358;
+    --color-emerald-700: #49352f;
+
+    --color-amber-50: #fcfaf7;
+    --color-amber-100: #f2e9e2;
+    --color-amber-200: #ede4dc;
+    --color-amber-400: #d8b9a8;
+    --color-amber-500: #a77b70;
+    --color-amber-600: #8f655c;
+    --color-amber-700: #49352f;
+    --color-amber-800: #3d2a25;
+
+    --color-green-50: #f2e9e2;
+    --color-green-600: #6b7358;
+    --color-green-700: #49352f;
+
+    --color-red-50: #f2e9e2;
+    --color-red-100: #ede4dc;
+    --color-red-200: #e5d5cc;
+    --color-red-500: #a77b70;
+    --color-red-600: #8f655c;
+    --color-red-700: #49352f;
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family: "Vazirmatn", sans-serif !important;
+}

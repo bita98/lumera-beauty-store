@@ -1,0 +1,29 @@
+/**
+ * LUMÉRA — پالت رنگی مرکزی
+ * chocolate #49352F | rosegold #A77B70 | blush #D8B9A8 | cream #F2E9E2 | ivory #FCFAF7
+ */
+:root {
+    --lumera-chocolate: #49352f;
+    --lumera-chocolate-dark: #3d2a25;
+    --lumera-rosegold: #a77b70;
+    --lumera-rosegold-dark: #8f655c;
+    --lumera-blush: #d8b9a8;
+    --lumera-cream: #f2e9e2;
+    --lumera-ivory: #fcfaf7;
+
+    /* semantic aliases (store.css & components) */
+    --color-primary: var(--lumera-chocolate);
+    --color-primary-dark: var(--lumera-chocolate-dark);
+    --color-primary-soft: var(--lumera-cream);
+    --color-accent: var(--lumera-rosegold);
+    --color-accent-soft: var(--lumera-blush);
+    --color-text: var(--lumera-chocolate);
+    --color-muted: var(--lumera-rosegold);
+    --color-border: #e8d9cf;
+    --color-surface: var(--lumera-cream);
+    --color-white: var(--lumera-ivory);
+    --color-bg: var(--lumera-ivory);
+
+    --shadow-primary: 0 7px 17px rgb(73 53 47 / 14%);
+    --shadow-card: 0 8px 30px rgb(73 53 47 / 5%);
+}

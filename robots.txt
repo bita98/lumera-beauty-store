@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /shop-project/
+Disallow: /shop-project/admin/
+Disallow: /shop-project/auth/
+Disallow: /shop-project/account/
+Disallow: /shop-project/cart.php
+Disallow: /shop-project/cart/
+Disallow: /shop-project/checkout.php
+Disallow: /shop-project/payment.php
+Disallow: /shop-project/payment/
+Disallow: /shop-project/order/
+
+Sitemap: /shop-project/sitemap.xml

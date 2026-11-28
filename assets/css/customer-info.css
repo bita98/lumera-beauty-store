@@ -1,0 +1,237 @@
+@import url('/shop-project/assets/css/lumera-theme.css');
+
+/* Customer information: display cards vs editable forms.
+   Loaded on storefront and admin so layout does not depend on Tailwind rebuild. */
+
+dd {
+    margin-inline-start: 0;
+}
+
+.customer-info {
+    overflow: hidden;
+    border: 1px solid var(--color-border, #e8d9cf);
+    border-radius: 20px;
+    background: #fff;
+}
+
+.customer-info__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--color-border, #e8d9cf);
+    background: var(--lumera-cream, #f2e9e2);
+}
+
+.customer-info__title {
+    margin: 0;
+    color: var(--lumera-chocolate, #49352f);
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.customer-info__action {
+    color: var(--lumera-rosegold, #a77b70);
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
+
+.customer-info__action a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.customer-info__action a:hover {
+    color: var(--lumera-chocolate, #49352f);
+}
+
+.customer-info__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+}
+
+.customer-info__field {
+    min-width: 0;
+    flex: 1 1 100%;
+    padding: 14px 16px;
+    border: 1px solid #eef2f7;
+    border-radius: 14px;
+    background: #f8fafc;
+}
+
+.customer-info__field--wide {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+}
+
+.customer-info__label {
+    display: block;
+    margin: 0 0 8px;
+    color: var(--lumera-rosegold, #a77b70);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.customer-info__value {
+    display: block;
+    margin: 0;
+    color: var(--lumera-chocolate, #49352f);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.customer-info__value--empty {
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.customer-info__value--multiline {
+    font-weight: 700;
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    max-width: 100%;
+    text-align: start;
+}
+
+.customer-info + .customer-info {
+    margin-top: 20px;
+}
+
+@media (min-width: 640px) {
+    .customer-info__grid {
+        gap: 14px;
+        padding: 18px;
+    }
+
+    .customer-info__field {
+        flex: 1 1 calc(50% - 7px);
+    }
+
+    .customer-info__field--wide {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 1100px) {
+    .customer-info--wide .customer-info__field {
+        flex: 1 1 calc(33.333% - 10px);
+    }
+
+    .customer-info--wide .customer-info__field--wide {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+.customer-form {
+    border: 1px solid var(--color-border, #e8d9cf);
+    border-radius: 20px;
+    background: #fff;
+    padding: 22px 20px;
+}
+
+.customer-form + .customer-form {
+    margin-top: 20px;
+}
+
+.customer-form__title {
+    margin: 0 0 18px;
+    color: var(--lumera-chocolate, #49352f);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.customer-form__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 18px;
+}
+
+.customer-form__grid > div {
+    min-width: 0;
+    flex: 1 1 100%;
+}
+
+.customer-form__field--wide {
+    flex: 1 1 100%;
+}
+
+.customer-form__label {
+    display: block;
+    margin: 0 0 8px;
+    color: #334155;
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.customer-form input[type="text"],
+.customer-form input[type="email"],
+.customer-form input[type="tel"],
+.customer-form textarea {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border, #e8d9cf);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--lumera-chocolate, #49352f);
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    outline: none;
+}
+
+.customer-form textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.customer-form input:focus,
+.customer-form textarea:focus {
+    border-color: #94a3b8;
+}
+
+.customer-form input[dir="ltr"] {
+    text-align: left;
+}
+
+@media (min-width: 640px) {
+    .customer-form {
+        padding: 28px 26px;
+    }
+
+    .customer-form__grid > div {
+        flex: 1 1 calc(50% - 9px);
+    }
+
+    .customer-form__field--wide {
+        flex: 1 1 100%;
+    }
+}
+
+/* Pair with existing main { lg:mr-64 }: sidebar must not overlay content below lg. */
+.admin-sidebar {
+    display: none;
+}
+
+@media (min-width: 1024px) {
+    .admin-sidebar {
+        display: flex;
+    }
+}

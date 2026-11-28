@@ -1,0 +1,28 @@
+# Local environment and secrets
+config/database.php
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs, caches, OS and editor files
+*.log
+*.cache
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Temporary and local test artifacts
+_tmp_*
+/_tmp_*
+
+# Personal data and local-only scripts (keep on this machine, never publish)
+database/backup-users-before-role-repair.sql
+uploads/products/_make_test_image.php
+uploads/**/_test.png
